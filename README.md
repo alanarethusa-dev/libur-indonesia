@@ -1,5 +1,7 @@
 # libur-indonesia
 
+[English](README.md) | [Bahasa Indonesia](README.id.md)
+
 Indonesian public holidays (**hari libur nasional**) and collective leave days (**cuti bersama**) for Python, taken from the official *Surat Keputusan Bersama (SKB) 3 Menteri*: the Minister of Religious Affairs, the Minister of Manpower, and the Minister of Administrative and Bureaucratic Reform.
 
 - No dependencies, pure Python 3.10+
