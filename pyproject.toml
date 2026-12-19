@@ -23,6 +23,9 @@ classifiers = [
   "Typing :: Typed",
 ]
 
+[project.scripts]
+libur-indonesia = "libur_indonesia.__main__:main"
+
 [project.optional-dependencies]
 test = ["pytest>=7"]
 

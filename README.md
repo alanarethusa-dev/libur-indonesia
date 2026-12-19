@@ -36,6 +36,18 @@ libur.available_years()                      # [2025, 2026, 2027]
 
 `Holiday` is a frozen dataclass with `date`, `name`, `type` (`"libur_nasional"` or `"cuti_bersama"`) and an `is_cuti_bersama` property. Asking about a year with no data raises `ValueError`.
 
+## Command line
+
+```bash
+python -m libur_indonesia 2026           # list all holidays in 2026
+python -m libur_indonesia 2026 --no-cuti # libur nasional only
+python -m libur_indonesia --next         # next holiday after today
+# 2026-08-17  libur_nasional  Proklamasi Kemerdekaan
+```
+
+Installing the package also provides the same interface as the
+`libur-indonesia` command.
+
 ## Data coverage
 
 | Year | Libur nasional | Cuti bersama | Legal basis |
