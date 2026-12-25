@@ -1,0 +1,146 @@
+{
+  "year": 2024,
+  "legal_basis": "SKB Menteri Agama, Menteri Ketenagakerjaan, dan Menteri PANRB Nomor 855 Tahun 2023, Nomor 3 Tahun 2023, Nomor 4 Tahun 2023, diubah dengan SKB Nomor 236 Tahun 2024, Nomor 1 Tahun 2024, Nomor 2 Tahun 2024 (26 Februari 2024; perubahan nama hari libur, tanggal tetap)",
+  "sources": [
+    "https://setkab.go.id/inilah-skb-3-menteri-libur-nasional-dan-cuti-bersama-2024/",
+    "https://jdih.kemenkoinfra.go.id/cfind/source/files/skb-3-menteri-nomor-855-3-4-tahun-2023.pdf",
+    "https://jdih.kemenkopmk.go.id/home/detail_peraturan/SKB+Perubahan+tentang+Hari+Libur+Nasional+dan+Cuti+Bersama+2024"
+  ],
+  "holidays": [
+    {
+      "date": "2024-01-01",
+      "name": "Tahun Baru 2024 Masehi",
+      "type": "libur_nasional"
+    },
+    {
+      "date": "2024-02-08",
+      "name": "Isra Mikraj Nabi Muhammad S.A.W.",
+      "type": "libur_nasional"
+    },
+    {
+      "date": "2024-02-09",
+      "name": "Tahun Baru Imlek 2575 Kongzili",
+      "type": "cuti_bersama"
+    },
+    {
+      "date": "2024-02-10",
+      "name": "Tahun Baru Imlek 2575 Kongzili",
+      "type": "libur_nasional"
+    },
+    {
+      "date": "2024-03-11",
+      "name": "Hari Suci Nyepi (Tahun Baru Saka 1946)",
+      "type": "libur_nasional"
+    },
+    {
+      "date": "2024-03-12",
+      "name": "Hari Suci Nyepi (Tahun Baru Saka 1946)",
+      "type": "cuti_bersama"
+    },
+    {
+      "date": "2024-03-29",
+      "name": "Wafat Yesus Kristus",
+      "type": "libur_nasional"
+    },
+    {
+      "date": "2024-03-31",
+      "name": "Kebangkitan Yesus Kristus (Paskah)",
+      "type": "libur_nasional"
+    },
+    {
+      "date": "2024-04-08",
+      "name": "Hari Raya Idul Fitri 1445 Hijriah",
+      "type": "cuti_bersama"
+    },
+    {
+      "date": "2024-04-09",
+      "name": "Hari Raya Idul Fitri 1445 Hijriah",
+      "type": "cuti_bersama"
+    },
+    {
+      "date": "2024-04-10",
+      "name": "Hari Raya Idul Fitri 1445 Hijriah",
+      "type": "libur_nasional"
+    },
+    {
+      "date": "2024-04-11",
+      "name": "Hari Raya Idul Fitri 1445 Hijriah",
+      "type": "libur_nasional"
+    },
+    {
+      "date": "2024-04-12",
+      "name": "Hari Raya Idul Fitri 1445 Hijriah",
+      "type": "cuti_bersama"
+    },
+    {
+      "date": "2024-04-15",
+      "name": "Hari Raya Idul Fitri 1445 Hijriah",
+      "type": "cuti_bersama"
+    },
+    {
+      "date": "2024-05-01",
+      "name": "Hari Buruh Internasional",
+      "type": "libur_nasional"
+    },
+    {
+      "date": "2024-05-09",
+      "name": "Kenaikan Yesus Kristus",
+      "type": "libur_nasional"
+    },
+    {
+      "date": "2024-05-10",
+      "name": "Kenaikan Yesus Kristus",
+      "type": "cuti_bersama"
+    },
+    {
+      "date": "2024-05-23",
+      "name": "Hari Raya Waisak 2568 BE",
+      "type": "libur_nasional"
+    },
+    {
+      "date": "2024-05-24",
+      "name": "Hari Raya Waisak 2568 BE",
+      "type": "cuti_bersama"
+    },
+    {
+      "date": "2024-06-01",
+      "name": "Hari Lahir Pancasila",
+      "type": "libur_nasional"
+    },
+    {
+      "date": "2024-06-17",
+      "name": "Hari Raya Idul Adha 1445 Hijriah",
+      "type": "libur_nasional"
+    },
+    {
+      "date": "2024-06-18",
+      "name": "Hari Raya Idul Adha 1445 Hijriah",
+      "type": "cuti_bersama"
+    },
+    {
+      "date": "2024-07-07",
+      "name": "1 Muharam Tahun Baru Islam 1446 Hijriah",
+      "type": "libur_nasional"
+    },
+    {
+      "date": "2024-08-17",
+      "name": "Proklamasi Kemerdekaan",
+      "type": "libur_nasional"
+    },
+    {
+      "date": "2024-09-16",
+      "name": "Maulid Nabi Muhammad S.A.W.",
+      "type": "libur_nasional"
+    },
+    {
+      "date": "2024-12-25",
+      "name": "Kelahiran Yesus Kristus",
+      "type": "libur_nasional"
+    },
+    {
+      "date": "2024-12-26",
+      "name": "Kelahiran Yesus Kristus",
+      "type": "cuti_bersama"
+    }
+  ]
+}

@@ -31,7 +31,7 @@ libur.next_holiday(date(2026, 12, 25))       # Holiday(date=2027-01-01, name='Ta
 for h in libur.holidays(2027):
     print(h.date, h.type, h.name)
 
-libur.available_years()                      # [2025, 2026, 2027]
+libur.available_years()                      # [2024, 2025, 2026, 2027]
 ```
 
 `Holiday` is a frozen dataclass with `date`, `name`, `type` (`"libur_nasional"` or `"cuti_bersama"`) and an `is_cuti_bersama` property. Asking about a year with no data raises `ValueError`.
@@ -52,6 +52,7 @@ Installing the package also provides the same interface as the
 
 | Year | Libur nasional | Cuti bersama | Legal basis |
 |------|---------------:|-------------:|-------------|
+| 2024 | 17 | 10 | SKB No. 855/2023, 3/2023, 4/2023, amended by No. 236/2024, 1/2024, 2/2024 (names only) |
 | 2025 | 17 | 11 | SKB No. 1017/2024, 2/2024, 2/2024, plus the August 2025 amendment adding 18 Aug |
 | 2026 | 17 | 8 | SKB No. 1497/2025, 2/2025, 5/2025 |
 | 2027 | 18 | 8 | SKB No. 1205/2026, 3/2026, 2/2026 |

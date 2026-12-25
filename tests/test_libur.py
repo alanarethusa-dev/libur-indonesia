@@ -16,7 +16,7 @@ from libur_indonesia import (
 )
 
 # Totals stated in each year's SKB 3 Menteri (2025 includes the 18 Aug addition).
-EXPECTED = {2025: (17, 11), 2026: (17, 8), 2027: (18, 8)}
+EXPECTED = {2024: (17, 10), 2025: (17, 11), 2026: (17, 8), 2027: (18, 8)}
 
 
 def test_version():
